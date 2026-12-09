@@ -121,9 +121,23 @@
               "icon": "lucide-file",
               "title": "Examen Parte 1"
             }
+          },
+          {
+            "id": "882a08707e5d1387",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Parcial 3/DEclaracion de variables/ciclo for.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ciclo for"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -290,21 +304,21 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "4c029eef6d7351c5",
+  "active": "882a08707e5d1387",
   "lastOpenFiles": [
-    "file:C:/Users/argel/Downloads/Examen Parte 1.md",
-    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
-    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
+    "Parcial 3/DEclaracion de variables/condicionales if, elif, else.md",
+    "Parcial 3/DEclaracion de variables/DEclaracion de variables.md",
     "Parcial 3/DEclaracion de variables/Preguntas.md",
+    "Parcial 3/DEclaracion de variables/if for n while.md",
+    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
+    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
+    "file:C:/Users/argel/Downloads/Examen Parte 1.md",
     "php/php hackeo.canvas",
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/README.md",
     "file:C:/Users/argel/Documents/GitHub/Examen Parte 1.md",
     "Sin título 1.base",
     "Pasted image 20261207155259.png",
     "Parcial 3/DEclaracion de variables/ciclo for.md",
-    "Parcial 3/DEclaracion de variables/condicionales if, elif, else.md",
-    "Parcial 3/DEclaracion de variables/DEclaracion de variables.md",
-    "Parcial 3/DEclaracion de variables/if for n while.md",
     "Sin título.base",
     "Sin título 2.base",
     "Pasted image 20261207155307.png",
