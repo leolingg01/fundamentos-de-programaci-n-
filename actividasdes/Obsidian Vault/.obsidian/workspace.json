@@ -86,49 +86,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parcial 3/DEclaracion de variables/Preguntas.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Preguntas"
-            }
-          },
-          {
-            "id": "5e02b854147f0945",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Tarea  Python vs Rust"
-            }
-          },
-          {
-            "id": "4c029eef6d7351c5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Examen Parte 1"
-            }
-          },
-          {
-            "id": "882a08707e5d1387",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Parcial 3/DEclaracion de variables/ciclo for.md",
+                "file": "Parcial 3/ciclo for.md",
                 "mode": "source",
                 "source": false
               },
@@ -137,7 +95,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -304,22 +262,29 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "882a08707e5d1387",
+  "active": "03807c06bc22dea5",
   "lastOpenFiles": [
-    "Parcial 3/Nuevo Documento de texto.txt",
-    "Parcial 3/DEclaracion de variables/condicionales if, elif, else.md",
-    "Parcial 3/DEclaracion de variables/DEclaracion de variables.md",
+    "Parcial 3/condicionales if, elif, else.md",
+    "Parcial 3/DEclaracion de variables.md",
+    "Parcial 3/if for n while.md",
+    "Parcial 3/Preguntas.md",
+    "Parcial 3/Tarea  Python vs Rust.md",
+    "Parcial 3/ciclo for.md",
+    "php/php hackeo.canvas",
+    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
+    "Tarea  Python vs Rust.md",
     "Parcial 3/DEclaracion de variables/Preguntas.md",
+    "Parcial 3/DEclaracion de variables/DEclaracion de variables.md",
+    "Parcial 3/DEclaracion de variables/condicionales if, elif, else.md",
+    "Parcial 3/DEclaracion de variables/ciclo for.md",
+    "Parcial 3/Nuevo Documento de texto.txt",
     "Parcial 3/DEclaracion de variables/if for n while.md",
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
-    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
     "file:C:/Users/argel/Downloads/Examen Parte 1.md",
-    "php/php hackeo.canvas",
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/README.md",
     "file:C:/Users/argel/Documents/GitHub/Examen Parte 1.md",
     "Sin título 1.base",
     "Pasted image 20261207155259.png",
-    "Parcial 3/DEclaracion de variables/ciclo for.md",
     "Sin título.base",
     "Sin título 2.base",
     "Pasted image 20261207155307.png",
