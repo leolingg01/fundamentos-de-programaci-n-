@@ -93,9 +93,37 @@
               "icon": "lucide-file",
               "title": "Preguntas"
             }
+          },
+          {
+            "id": "5e02b854147f0945",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tarea  Python vs Rust"
+            }
+          },
+          {
+            "id": "4c029eef6d7351c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Examen Parte 1"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -262,8 +290,12 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "03807c06bc22dea5",
+  "active": "4c029eef6d7351c5",
   "lastOpenFiles": [
+    "file:C:/Users/argel/Downloads/Examen Parte 1.md",
+    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
+    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
+    "Parcial 3/DEclaracion de variables/Preguntas.md",
     "php/php hackeo.canvas",
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/README.md",
     "file:C:/Users/argel/Documents/GitHub/Examen Parte 1.md",
@@ -273,7 +305,6 @@
     "Parcial 3/DEclaracion de variables/condicionales if, elif, else.md",
     "Parcial 3/DEclaracion de variables/DEclaracion de variables.md",
     "Parcial 3/DEclaracion de variables/if for n while.md",
-    "Parcial 3/DEclaracion de variables/Preguntas.md",
     "Sin título.base",
     "Sin título 2.base",
     "Pasted image 20261207155307.png",
@@ -282,8 +313,6 @@
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/actividasdes/Examen Parte 1.md",
     "Sin título.canvas",
     "Sin título 1.canvas",
-    "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/tareas/Tarea  Python vs Rust.md",
-    "file:C:/Users/argel/Downloads/Examen Parte 1.md",
     "file:C:/Users/argel/Downloads/Tarea  Python vs Rust (1).md",
     "file:C:/Users/argel/Downloads/Tarea  Python vs Rust.md",
     "C",
