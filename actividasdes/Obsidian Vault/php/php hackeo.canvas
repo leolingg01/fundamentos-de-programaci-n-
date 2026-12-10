@@ -1,6 +1,0 @@
-{
-	"nodes":[
-		{"id":"47fe91dd3e6a1b03","x":236,"y":-1300,"width":250,"height":1364,"type":"text","text":"Básicamente, PHP tiene unas vulnerabilidades bastante graves que pueden hacer que alguien se aproveche de errores del sistema para meterse en un servidor sin permiso. Una de ellas tiene que ver con la memoria, porque PHP puede manejarla de forma incorrecta y provocar errores que un hacker podría aprovechar para ejecutar código malicioso. La otra ocurre cuando el programa sigue utilizando información de memoria que ya debería haber dejado de usar, lo que también puede abrir una puerta a los ataques.\n\n¿Y por qué es tan grave? Pues porque alguien podría aprovechar estos errores para robar información, modificar archivos, tomar control de un servidor o incluso hacer que una página web deje de funcionar. Lo peor es que, dependiendo del caso, no necesita tener una cuenta ni iniciar sesión para intentar aprovecharse de la falla.\n\nLa solución es mantener PHP actualizado, porque los desarrolladores publican versiones que corrigen estos errores. En pocas palabras, es como dejar una puerta abierta en tu casa sin darte cuenta: tal vez nadie entre, pero existe el riesgo. Por eso es importante actualizar los sistemas y no dejar esos errores sin atender."}
-	],
-	"edges":[]
-}
