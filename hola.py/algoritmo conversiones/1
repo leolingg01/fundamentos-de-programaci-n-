@@ -1,0 +1,118 @@
+import os
+
+def limpiar_pantalla():
+    os.system('cls' if os.name == 'nt' else 'clear')
+
+def convertir_base(n, base):
+    """Convierte un entero >= 0 a la base indicada (2, 8 o 16) por divisiones sucesivas."""
+    if n == 0:
+        return '0'
+    digitos = '0123456789ABCDEF'
+    resultado = ''
+    aux = n
+    while aux > 0:
+        resultado = digitos[aux % base] + resultado
+        aux = aux // base
+    return resultado
+
+def leer_entero_no_negativo():
+    while True:
+        try:
+            num = float(input('Ingresa un numero decimal entero (>= 0): '))
+        except ValueError:
+            print('Error: Solo se aceptan numeros enteros positivos o cero.')
+            continue
+        if num < 0 or num != int(num):
+            print('Error: Solo se aceptan numeros enteros positivos o cero.')
+        else:
+            return int(num)
+
+def leer_opcion():
+    try:
+        return int(input())
+    except ValueError:
+        return 0  # se tratará como opción no válida
+
+def main():
+    historial = []      # guarda máximo 5 elementos
+    cont = 0
+    seguir = 'S'
+
+    while seguir in ('S', 's'):
+        limpiar_pantalla()
+        print('==============================================')
+        print('   CONVERSIONES ')
+        print('==============================================')
+
+        num_entero = leer_entero_no_negativo()
+
+        print()
+        print('Seleccione una opcion:')
+        print('1. Convertir a Binario')
+        print('2. Convertir a Octal')
+        print('3. Convertir a Hexadecimal')
+        print('4. Conversion simultanea a las 3 base')
+        print('5. Ver historial de ultimas 5 conversiones')
+        print('6. Salir')
+        op = leer_opcion()
+        print()
+
+        binario = octal = hexa = ''
+
+        # --- CALCULO BINARIO ---
+        if op in (1, 4):
+            binario = convertir_base(num_entero, 2)
+            print('Binario:     ', binario)
+
+        # --- CALCULO OCTAL ---
+        if op in (2, 4):
+            octal = convertir_base(num_entero, 8)
+            print('Octal:       ', octal)
+
+        # --- CALCULO HEXADECIMAL ---
+        if op in (3, 4):
+            hexa = convertir_base(num_entero, 16)
+            print('Hexadecimal: ', hexa)
+
+        # --- GUARDAR HISTORIAL Y CONTADOR ---
+        if 1 <= op <= 4:
+            cont += 1
+
+            if len(historial) >= 5:
+                historial.pop(0)  # desplaza el historial
+
+            if op == 1:
+                historial.append(f'{num_entero} -> Bin: {binario}')
+            elif op == 2:
+                historial.append(f'{num_entero} -> Oct: {octal}')
+            elif op == 3:
+                historial.append(f'{num_entero} -> Hex: {hexa}')
+            else:
+                historial.append(
+                    f'{num_entero} -> Bin:{binario} | Oct:{octal} | Hex:{hexa}'
+                )
+
+        # --- MOSTRAR HISTORIAL ---
+        if op == 5:
+            print('--- ULTIMAS CONVERSIONES ---')
+            if not historial:
+                print('Aun no hay conversiones registradas.')
+            else:
+                for i, item in enumerate(historial, start=1):
+                    print(f'{i}. {item}')
+
+        # --- CONTROL DE SALIDA ---
+        if op == 6:
+            seguir = 'N'
+        else:
+            if op < 1 or op > 6:
+                print('Opcion no valida.')
+            print()
+            print('Total de conversiones en la sesion:', cont)
+            seguir = input('¿Desea realizar otra operacion? (s/n): ')
+
+    print()
+    print('Sistema finalizado. Operaciones realizadas:', cont)
+
+if __name__ == '__main__':
+    main()
