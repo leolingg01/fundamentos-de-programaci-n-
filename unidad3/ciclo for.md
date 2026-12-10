@@ -1,0 +1,1 @@
+repite un bloque mientras una condicion sea verdadera
