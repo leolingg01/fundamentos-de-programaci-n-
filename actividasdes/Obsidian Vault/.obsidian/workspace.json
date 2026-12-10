@@ -86,12 +86,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Parcial 3/ciclo for.md",
+                "file": "Parcial 3/Preguntas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ciclo for"
+              "title": "Preguntas"
             }
           }
         ],
@@ -264,11 +264,11 @@
   },
   "active": "03807c06bc22dea5",
   "lastOpenFiles": [
-    "Parcial 3/condicionales if, elif, else.md",
-    "Parcial 3/DEclaracion de variables.md",
-    "Parcial 3/if for n while.md",
-    "Parcial 3/Preguntas.md",
     "Parcial 3/Tarea  Python vs Rust.md",
+    "Parcial 3/Preguntas.md",
+    "Parcial 3/if for n while.md",
+    "Parcial 3/DEclaracion de variables.md",
+    "Parcial 3/condicionales if, elif, else.md",
     "Parcial 3/ciclo for.md",
     "php/php hackeo.canvas",
     "file:C:/Users/argel/Documents/GitHub/fundamentos-de-programaci-n-/examen/Examen Parte 1.md",
